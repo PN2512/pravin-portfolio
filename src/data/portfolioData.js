@@ -98,6 +98,31 @@ export const ENGINEERING_PROJECTS = [
     },
   },
   {
+    id: "vcart-ecommerce",
+    title: "VCart – AI-Powered MERN E-Commerce",
+    category: "web-ai",
+    track: "engineering",
+    featured: true,
+    status: "Live on Vercel",
+    summary:
+      "Full-stack MERN e-commerce platform with voice-assisted navigation, Cloudinary product media, JWT cookie authentication, quick-view modals, slide-over cart drawer, wishlist, and order tracking.",
+    highlights: [
+      "Voice-command navigation, live search, category/size filters, and responsive product grid",
+      "Secure JWT & Google Sign-In authentication with cart persistence and order checkout",
+      "Deployed on Vercel with MongoDB Atlas and Cloudinary image delivery",
+    ],
+    stack: ["MongoDB", "Express.js", "React.js", "Node.js", "Cloudinary", "Vercel"],
+    skillTags: ["mern", "react-vite", "node", "mongodb", "ai-workflows"],
+    links: {
+      live: "https://vcart-ecommerce-app.vercel.app",
+      github: "https://github.com/PN2512/vcart-ecommerce-mern",
+    },
+    metrics: {
+      primaryLabel: "Deployment",
+      primaryValue: "Vercel Live",
+    },
+  },
+  {
     id: "do-it",
     title: "Do.it – Smart Task Tracker & PWA",
     category: "web-ai",
