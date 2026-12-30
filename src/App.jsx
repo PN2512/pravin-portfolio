@@ -369,6 +369,7 @@ export function App() {
         profile={profile}
         theme={effectiveTheme}
         onToggleTheme={handleToggleVisitorTheme}
+        onOpenAdmin={() => navigateTo("/admin")}
       />
 
       <main id="main-content" tabIndex={-1}>

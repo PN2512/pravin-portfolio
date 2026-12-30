@@ -1,26 +1,42 @@
-import { Download, Github, Mail, Moon, Sun } from "lucide-react";
+import { Download, Github, Lock, Mail, Moon, Sun } from "lucide-react";
 
-export function Navbar({ profile, theme, onToggleTheme }) {
+export function Navbar({ profile, theme, onToggleTheme, onOpenAdmin }) {
   return (
     <header className="site-header">
       <a href="#main-content" className="skip-link visually-hidden">
         Skip to main content
       </a>
       <div className="container header-inner">
-        <a href="#top" className="brand-link" aria-label={`${profile.name} home`}>
-          {profile.avatarUrl && (
-            <img
-              src={profile.avatarUrl}
-              alt=""
-              className="nav-avatar"
-              width={34}
-              height={34}
-              decoding="async"
-            />
-          )}
-          <span className="brand-name">{profile.name}</span>
-          <span className="brand-monogram">{profile.handle}</span>
-        </a>
+        <div className="brand-group">
+          <a href="#top" className="brand-link" aria-label={`${profile.name} home`}>
+            {profile.avatarUrl && (
+              <img
+                src={profile.avatarUrl}
+                alt=""
+                className="nav-avatar"
+                width={34}
+                height={34}
+                decoding="async"
+              />
+            )}
+            <span className="brand-name">{profile.name}</span>
+            <span className="brand-monogram">{profile.handle}</span>
+          </a>
+          <a
+            href="/admin"
+            onClick={(e) => {
+              if (onOpenAdmin) {
+                e.preventDefault();
+                onOpenAdmin();
+              }
+            }}
+            className="nav-admin-pill"
+            aria-label="Open portfolio admin panel"
+          >
+            <Lock size={13} aria-hidden="true" />
+            <span>Admin</span>
+          </a>
+        </div>
 
         <nav aria-label="Primary">
           <ul className="nav-links">
