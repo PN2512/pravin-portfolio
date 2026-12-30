@@ -1,0 +1,48 @@
+.admin-avatar-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.9rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: var(--bg-surface);
+}
+
+.admin-avatar-preview {
+  width: 72px;
+  height: 72px;
+  flex: none;
+  border-radius: var(--radius-md);
+  object-fit: cover;
+  object-position: center 22%;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-elevated);
+}
+
+.admin-avatar-controls {
+  display: grid;
+  gap: 0.5rem;
+  flex: 1;
+  min-width: 210px;
+}
+
+.admin-avatar-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.admin-file-btn {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.admin-file-btn input[type="file"] {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
