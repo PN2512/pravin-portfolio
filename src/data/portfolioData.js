@@ -73,6 +73,31 @@ export const FILTER_TABS = [
 
 export const ENGINEERING_PROJECTS = [
   {
+    id: "do-it",
+    title: "Do.it – Real-Time Private Task Manager",
+    category: "web-ai",
+    track: "engineering",
+    featured: true,
+    status: "Live on Vercel",
+    summary:
+      "Full-stack MERN & installable PWA task manager with Gmail-verified Google OAuth, strict per-user task isolation, multi-tab real-time sync, schedule timeline, and customizable Web Audio notification tones.",
+    highlights: [
+      "Gmail-verified Google OAuth + JWT authentication with strict per-user MongoDB isolation",
+      "Real-time background & multi-tab sync with navigation views (Tasks, Schedule, Overview, Settings)",
+      "Customizable reminder tones (Chime, Bell, Pulse, Marimba, Digital) & browser push alerts",
+    ],
+    stack: ["MongoDB", "Express.js", "React.js", "Node.js", "Google OAuth", "PWA", "Vercel"],
+    skillTags: ["mern", "react-vite", "node", "mongodb", "ui-proto"],
+    links: {
+      live: "https://do-it-app-theta.vercel.app",
+      github: "https://github.com/PN2512/Do.it",
+    },
+    metrics: {
+      primaryLabel: "Deployment",
+      primaryValue: "Vercel Live",
+    },
+  },
+  {
     id: "palan-2",
     title: "Palan – Pet Care Companion",
     category: "web-ai",
